@@ -1,6 +1,6 @@
 # Java Text RPG
 
-This is a text-based RPG I made for my CIS 240 (Intro to Programming) class at Colorado State University, Fall 2025.
+This is a text-based RPG I made for my CIS 240 (Application Design and Development) class at Colorado State University, Fall 2025.
 
 ## What it does
 
